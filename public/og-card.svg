@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" fill="none">
+  <rect width="1200" height="630" fill="#07111F"/>
+  <circle cx="971" cy="126" r="230" fill="#0F2D46"/>
+  <circle cx="214" cy="534" r="247" fill="#0B2033"/>
+  <rect x="80" y="80" width="1040" height="470" rx="36" fill="url(#paint0_linear)"/>
+  <text x="132" y="245" fill="#F4F1EA" font-family="Arial, sans-serif" font-size="72" font-weight="700">
+    Clínica+
+  </text>
+  <text x="132" y="325" fill="#C7D6E2" font-family="Arial, sans-serif" font-size="36">
+    Plataforma premium para médicos brasileiros.
+  </text>
+  <text x="132" y="385" fill="#3DD9B6" font-family="Arial, sans-serif" font-size="30">
+    Landing page oficial + waitlist com alta conversão.
+  </text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="80" y1="80" x2="1120" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B182B"/>
+      <stop offset="1" stop-color="#102841"/>
+    </linearGradient>
+  </defs>
+</svg>
